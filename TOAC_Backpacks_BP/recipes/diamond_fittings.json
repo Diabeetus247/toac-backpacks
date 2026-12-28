@@ -1,0 +1,15 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "toac_backpacks:diamond_fittings" },
+    "tags": ["crafting_table"],
+    "pattern": ["MLM", "LSL", "MLM"],
+    "key": {
+      "M": { "item": "minecraft:diamond" },
+      "L": { "item": "minecraft:leather" },
+      "S": { "item": "minecraft:string" }
+    },
+    "unlock": [{ "item": "toac_backpacks:gold_backpack" }],
+    "result": { "item": "toac_backpacks:diamond_fittings" }
+  }
+}

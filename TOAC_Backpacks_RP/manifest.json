@@ -1,0 +1,14 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "TOAC Backpacks (Resources)",
+    "description": "Models, pictures and texts for TOAC Backpacks. Made by TOAC Studios.",
+    "uuid": "d43b60f8-1c97-4e5a-a2d6-97b85c0e4f3a",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 30]
+  },
+  "modules": [{ "type": "resources", "uuid": "71f5e2ad-c608-4b39-95f0-3ad8b61c7e04", "version": [1, 0, 0] }],
+  "dependencies": [{ "uuid": "5e2a9c14-7d3b-4f60-9a81-c6e04b7d1f21", "version": [1, 0, 0] }],
+  "capabilities": ["pbr"],
+  "metadata": { "authors": ["TOAC Studios"], "license": "See LICENSE.md", "url": "https://toacsmp.com" }
+}

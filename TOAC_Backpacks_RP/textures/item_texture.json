@@ -1,0 +1,18 @@
+{
+  "resource_pack_name": "toac_backpacks",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "toac_backpacks_closed_slot": { "textures": "textures/items/toac_backpacks/closed_slot" },
+    "toac_backpacks_copper_backpack": { "textures": "textures/items/toac_backpacks/copper_backpack" },
+    "toac_backpacks_copper_fittings": { "textures": "textures/items/toac_backpacks/copper_fittings" },
+    "toac_backpacks_diamond_backpack": { "textures": "textures/items/toac_backpacks/diamond_backpack" },
+    "toac_backpacks_diamond_fittings": { "textures": "textures/items/toac_backpacks/diamond_fittings" },
+    "toac_backpacks_gold_backpack": { "textures": "textures/items/toac_backpacks/gold_backpack" },
+    "toac_backpacks_gold_fittings": { "textures": "textures/items/toac_backpacks/gold_fittings" },
+    "toac_backpacks_iron_backpack": { "textures": "textures/items/toac_backpacks/iron_backpack" },
+    "toac_backpacks_iron_fittings": { "textures": "textures/items/toac_backpacks/iron_fittings" },
+    "toac_backpacks_leather_backpack": { "textures": "textures/items/toac_backpacks/leather_backpack" },
+    "toac_backpacks_netherite_backpack": { "textures": "textures/items/toac_backpacks/netherite_backpack" },
+    "toac_backpacks_netherite_fittings": { "textures": "textures/items/toac_backpacks/netherite_fittings" }
+  }
+}

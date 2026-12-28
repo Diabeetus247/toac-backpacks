@@ -1,0 +1,26 @@
+## Items
+item.toac_backpacks:leather_backpack=Leather Backpack
+item.toac_backpacks:copper_backpack=Copper Backpack
+item.toac_backpacks:iron_backpack=Iron Backpack
+item.toac_backpacks:gold_backpack=Golden Backpack
+item.toac_backpacks:diamond_backpack=Diamond Backpack
+item.toac_backpacks:netherite_backpack=Netherite Backpack
+
+item.toac_backpacks:copper_fittings=Copper Fittings\n§eUse on a Leather Backpack that is set down
+item.toac_backpacks:iron_fittings=Iron Fittings\n§eUse on a Copper Backpack that is set down
+item.toac_backpacks:gold_fittings=Golden Fittings\n§eUse on an Iron Backpack that is set down
+item.toac_backpacks:diamond_fittings=Diamond Fittings\n§eUse on a Golden Backpack that is set down
+item.toac_backpacks:netherite_fittings=Netherite Fittings\n§eUse on a Diamond Backpack that is set down
+
+item.toac_backpacks:closed_slot=Closed\n§eBetter fittings open this slot
+
+## The backpack in the world
+entity.toac_backpacks:backpack.name=Backpack
+
+## Messages
+toac_backpacks.slots_used=§r§e%1 of %2 slots used
+toac_backpacks.set_down=Use it to open. Sneak and use it, or hit it, to pick it up
+toac_backpacks.no_room=There is no room for the backpack here
+toac_backpacks.no_containers=Nothing that holds items itself fits in a backpack
+toac_backpacks.wrong_fittings=These fittings go on this one: %1
+toac_backpacks.upgraded=Upgraded: %1

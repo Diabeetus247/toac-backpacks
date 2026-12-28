@@ -1,0 +1,15 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "toac_backpacks:gold_backpack",
+      "menu_category": { "category": "equipment" }
+    },
+    "components": {
+      "minecraft:icon": "toac_backpacks_gold_backpack",
+      "minecraft:max_stack_size": 1,
+      "minecraft:allow_off_hand": true,
+      "toac_backpacks:set_down": {}
+    }
+  }
+}

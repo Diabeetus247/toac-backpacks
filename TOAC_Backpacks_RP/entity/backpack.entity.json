@@ -1,0 +1,69 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "toac_backpacks:backpack",
+      "materials": { "default": "entity_alphatest" },
+      "textures": {
+        "leather": "textures/entity/toac_backpacks/leather",
+        "copper": "textures/entity/toac_backpacks/copper",
+        "iron": "textures/entity/toac_backpacks/iron",
+        "gold": "textures/entity/toac_backpacks/gold",
+        "diamond": "textures/entity/toac_backpacks/diamond",
+        "netherite": "textures/entity/toac_backpacks/netherite"
+      },
+      "geometry": {
+        "leather": "geometry.toac_backpacks.leather",
+        "copper": "geometry.toac_backpacks.copper",
+        "iron": "geometry.toac_backpacks.iron",
+        "gold": "geometry.toac_backpacks.gold",
+        "diamond": "geometry.toac_backpacks.diamond",
+        "netherite": "geometry.toac_backpacks.netherite"
+      },
+      "animations": {
+        "leather": "animation.toac_backpacks.leather_standing",
+        "copper": "animation.toac_backpacks.copper_standing",
+        "iron": "animation.toac_backpacks.iron_standing",
+        "gold": "animation.toac_backpacks.gold_standing",
+        "diamond": "animation.toac_backpacks.diamond_standing",
+        "netherite": "animation.toac_backpacks.netherite_standing"
+      },
+      "scripts": {
+        "pre_animation": [
+          "v.lid = math.lerp(v.lid ?? 0.0, q.property('toac_backpacks:open') ? 1.0 : 0.0, math.min(1.0, q.delta_time * 7.0));",
+          "v.d = math.min(q.delta_time, 0.05);",
+          "v.w = 0.0;",
+          "v.bob = 0.0;",
+          "v.cv = (v.cv ?? 0.0) + (-62.0 * (v.ca ?? 0.0) - 2.2 * (v.cv ?? 0.0)) * v.d - 210.0 * (v.lid - (v.lo ?? v.lid));",
+          "v.ca = math.clamp((v.ca ?? 0.0) + v.cv * v.d, -30.0, 40.0);",
+          "v.sv = (v.sv ?? 0.0) + (-62.0 * (v.sa ?? 0.0) - 2.2 * (v.sv ?? 0.0)) * v.d + 90.0 * (v.lid - (v.lo ?? v.lid));",
+          "v.sa = math.clamp((v.sa ?? 0.0) + v.sv * v.d, -28.0, 28.0);",
+          "v.lo = v.lid;"
+        ],
+        "animate": [
+          { "leather": "q.property('toac_backpacks:tier') == 0" },
+          { "copper": "q.property('toac_backpacks:tier') == 1" },
+          { "iron": "q.property('toac_backpacks:tier') == 2" },
+          { "gold": "q.property('toac_backpacks:tier') == 3" },
+          { "diamond": "q.property('toac_backpacks:tier') == 4" },
+          { "netherite": "q.property('toac_backpacks:tier') == 5" }
+        ]
+      },
+      "render_controllers": [
+        { "controller.render.toac_backpacks.leather": "q.property('toac_backpacks:tier') == 0" },
+        { "controller.render.toac_backpacks.copper": "q.property('toac_backpacks:tier') == 1" },
+        { "controller.render.toac_backpacks.copper_glow": "q.property('toac_backpacks:tier') == 1" },
+        { "controller.render.toac_backpacks.iron": "q.property('toac_backpacks:tier') == 2" },
+        { "controller.render.toac_backpacks.iron_glow": "q.property('toac_backpacks:tier') == 2" },
+        { "controller.render.toac_backpacks.gold": "q.property('toac_backpacks:tier') == 3" },
+        { "controller.render.toac_backpacks.gold_glow": "q.property('toac_backpacks:tier') == 3" },
+        { "controller.render.toac_backpacks.diamond": "q.property('toac_backpacks:tier') == 4" },
+        { "controller.render.toac_backpacks.diamond_glow": "q.property('toac_backpacks:tier') == 4" },
+        { "controller.render.toac_backpacks.netherite": "q.property('toac_backpacks:tier') == 5" },
+        {
+          "controller.render.toac_backpacks.netherite_glow": "q.property('toac_backpacks:tier') == 5"
+        }
+      ]
+    }
+  }
+}

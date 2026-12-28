@@ -1,0 +1,25 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "TOAC Backpacks",
+    "description": "Six backpacks you wear on your back. Made by TOAC Studios.",
+    "uuid": "5e2a9c14-7d3b-4f60-9a81-c6e04b7d1f21",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 30]
+  },
+  "modules": [
+    { "type": "data", "uuid": "0c8f7b52-3e94-4a1d-b6c7-2f5d9e8a4173", "version": [1, 0, 0] },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "b917d3e6-58a0-4c2f-8e4b-61fa0d7c3952",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    { "uuid": "d43b60f8-1c97-4e5a-a2d6-97b85c0e4f3a", "version": [1, 0, 0] },
+    { "module_name": "@minecraft/server", "version": "2.8.0" }
+  ],
+  "metadata": { "authors": ["TOAC Studios"], "license": "See LICENSE.md", "url": "https://toacsmp.com" }
+}

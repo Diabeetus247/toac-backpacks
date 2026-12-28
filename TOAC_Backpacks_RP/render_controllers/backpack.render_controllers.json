@@ -1,0 +1,111 @@
+{
+  "format_version": "1.10.0",
+  "render_controllers": {
+    "controller.render.toac_backpacks.leather": {
+      "geometry": "Geometry.leather",
+      "materials": [{ "*": "Material.default" }],
+      "textures": ["Texture.leather"]
+    },
+    "controller.render.toac_backpacks.copper": {
+      "geometry": "Geometry.copper",
+      "materials": [{ "*": "Material.default" }],
+      "textures": ["Texture.copper"],
+      "part_visibility": [{ "*": true }, { "glow_lamp": false }]
+    },
+    "controller.render.toac_backpacks.copper_glow": {
+      "geometry": "Geometry.copper",
+      "materials": [{ "*": "Material.default" }],
+      "textures": ["Texture.copper"],
+      "ignore_lighting": true,
+      "part_visibility": [{ "*": false }, { "glow_lamp": true }]
+    },
+    "controller.render.toac_backpacks.iron": {
+      "geometry": "Geometry.iron",
+      "materials": [{ "*": "Material.default" }],
+      "textures": ["Texture.iron"],
+      "part_visibility": [{ "*": true }, { "glow_lamp": false }]
+    },
+    "controller.render.toac_backpacks.iron_glow": {
+      "geometry": "Geometry.iron",
+      "materials": [{ "*": "Material.default" }],
+      "textures": ["Texture.iron"],
+      "ignore_lighting": true,
+      "part_visibility": [{ "*": false }, { "glow_lamp": true }]
+    },
+    "controller.render.toac_backpacks.gold": {
+      "geometry": "Geometry.gold",
+      "materials": [{ "*": "Material.default" }],
+      "textures": ["Texture.gold"],
+      "part_visibility": [{ "*": true }, { "glow_m1": false }, { "glow_m2": false }, { "glow_m3": false }, { "glow_net": false }]
+    },
+    "controller.render.toac_backpacks.gold_glow": {
+      "geometry": "Geometry.gold",
+      "materials": [{ "*": "Material.default" }],
+      "textures": ["Texture.gold"],
+      "ignore_lighting": true,
+      "part_visibility": [{ "*": false }, { "glow_m1": true }, { "glow_m2": true }, { "glow_m3": true }, { "glow_net": true }]
+    },
+    "controller.render.toac_backpacks.diamond": {
+      "geometry": "Geometry.diamond",
+      "materials": [{ "*": "Material.default" }],
+      "textures": ["Texture.diamond"],
+      "part_visibility": [
+        { "*": true },
+        { "glow_clasp": false },
+        { "glow_o1": false },
+        { "glow_o2": false },
+        { "glow_o3": false },
+        { "glow_sl": false },
+        { "glow_sr": false },
+        { "glow_vials": false }
+      ]
+    },
+    "controller.render.toac_backpacks.diamond_glow": {
+      "geometry": "Geometry.diamond",
+      "materials": [{ "*": "Material.default" }],
+      "textures": ["Texture.diamond"],
+      "ignore_lighting": true,
+      "part_visibility": [
+        { "*": false },
+        { "glow_clasp": true },
+        { "glow_o1": true },
+        { "glow_o2": true },
+        { "glow_o3": true },
+        { "glow_sl": true },
+        { "glow_sr": true },
+        { "glow_vials": true }
+      ]
+    },
+    "controller.render.toac_backpacks.netherite": {
+      "geometry": "Geometry.netherite",
+      "materials": [{ "*": "Material.default" }],
+      "textures": ["Texture.netherite"],
+      "part_visibility": [
+        { "*": true },
+        { "glow_clasp": false },
+        { "glow_lamp": false },
+        { "glow_o1": false },
+        { "glow_o2": false },
+        { "glow_o3": false },
+        { "glow_sl": false },
+        { "glow_sr": false }
+      ]
+    },
+    "controller.render.toac_backpacks.netherite_glow": {
+      "geometry": "Geometry.netherite",
+      "materials": [{ "*": "Material.default" }],
+      "textures": ["Texture.netherite"],
+      "ignore_lighting": true,
+      "part_visibility": [
+        { "*": false },
+        { "glow_clasp": true },
+        { "glow_lamp": true },
+        { "glow_o1": true },
+        { "glow_o2": true },
+        { "glow_o3": true },
+        { "glow_sl": true },
+        { "glow_sr": true }
+      ]
+    }
+  }
+}

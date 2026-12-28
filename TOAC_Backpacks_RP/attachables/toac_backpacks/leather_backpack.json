@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "toac_backpacks:leather_backpack",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "leather": "textures/entity/toac_backpacks/leather" },
+      "geometry": { "leather": "geometry.toac_backpacks.leather_worn" },
+      "animations": { "worn": "animation.toac_backpacks.leather_worn", "hidden": "animation.toac_backpacks.hidden" },
+      "scripts": {
+        "pre_animation": [
+          "v.d = math.min(q.delta_time, 0.05);",
+          "v.w = math.min(q.modified_move_speed * 1.15, 1.0);",
+          "v.p = q.modified_distance_moved * 28.63;",
+          "v.ty = q.body_y_rotation;",
+          "v.t = math.clamp(math.min_angle(v.ty - (v.yo ?? v.ty)), -12.0, 12.0);",
+          "v.yo = v.ty;",
+          "v.lift = q.is_on_ground ? 0.0 : math.clamp(q.vertical_speed * -5.0, 0.0, 48.0);",
+          "v.cv = (v.cv ?? 0.0) + (62.0 * (v.lift - (v.ca ?? 0.0)) - 2.6 * (v.cv ?? 0.0) + 760.0 * v.w * math.sin(v.p * 2.0)) * v.d - 150.0 * (v.w - (v.wo ?? 0.0));",
+          "v.ca = math.clamp((v.ca ?? 0.0) + v.cv * v.d, -30.0, 55.0);",
+          "v.wo = v.w;",
+          "v.sv = (v.sv ?? 0.0) + (-62.0 * (v.sa ?? 0.0) - 2.6 * (v.sv ?? 0.0) + 420.0 * v.w * math.sin(v.p)) * v.d + 9.0 * v.t;",
+          "v.sa = math.clamp((v.sa ?? 0.0) + v.sv * v.d, -28.0, 28.0);",
+          "v.bob = v.w * math.sin(v.p * 2.0);"
+        ],
+        "animate": ["worn", { "hidden": "c.is_first_person" }]
+      },
+      "render_controllers": ["controller.render.toac_backpacks.leather"]
+    }
+  }
+}

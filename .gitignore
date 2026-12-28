@@ -1,0 +1,40 @@
+# Private things: never in here
+.env
+.env.*
+*.key
+*.pem
+*.secret
+credentials*
+secrets*
+
+# Server and world files
+worlds/
+db/
+level.dat
+level.dat_old
+levelname.txt
+server.properties
+permissions.json
+allowlist.json
+whitelist.json
+*.mcworld
+
+# Logs and leftovers
+*.log
+*.tmp
+*.bak
+*.old
+*.before-*
+
+# Tools
+node_modules/
+__pycache__/
+*.pyc
+
+# Editors and systems
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

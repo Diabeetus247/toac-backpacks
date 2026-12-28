@@ -1,0 +1,27 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "toac_backpacks:backpack",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "properties": {
+        "toac_backpacks:tier": { "type": "int", "range": [0, 5], "default": 0, "client_sync": true },
+        "toac_backpacks:open": { "type": "bool", "default": false, "client_sync": true }
+      }
+    },
+    "components": {
+      "minecraft:type_family": { "family": ["toac_backpacks", "inanimate"] },
+      "minecraft:collision_box": { "width": 0.7, "height": 0.85 },
+      "minecraft:physics": {},
+      "minecraft:pushable": { "is_pushable": false, "is_pushable_by_piston": true },
+      "minecraft:knockback_resistance": { "value": 1 },
+      "minecraft:damage_sensor": { "triggers": { "cause": "all", "deals_damage": "no" } },
+      "minecraft:fire_immune": {},
+      "minecraft:breathable": { "breathes_air": true, "breathes_water": true },
+      "minecraft:persistent": {},
+      "minecraft:nameable": { "always_show": false, "allow_name_tag_renaming": true },
+      "minecraft:inventory": { "container_type": "container", "inventory_size": 27 }
+    }
+  }
+}
