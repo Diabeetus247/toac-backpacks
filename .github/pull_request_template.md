@@ -14,6 +14,6 @@ Your gamertag is fine. If somebody helped you, or a part comes from somewhere el
 
 
 ---
-**Is this page confusing?** [Use this form instead](https://github.com/Diabeetus247/toac-backpacks/issues/new?template=4-i-made-something.yml). It asks one thing at a time, and you just drop your file in.
+**Is this page confusing?** [Use this form instead](https://github.com/Diabeetus247/toac-backpacks/issues/new?template=4-i-made-something.yml). It has an example in every box, and a place to drop your file.
 
 Everybody can read this page, so leave out passwords and server addresses. What you send in is shared under [the pack's rules](https://github.com/Diabeetus247/toac-backpacks/blob/release/LICENSE.md).
