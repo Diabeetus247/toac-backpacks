@@ -8,6 +8,12 @@ It uses vanilla materials only, and it works in any world: our server and our ma
 
 ![The six backpacks, worn](pictures/tiers.png)
 
+## Download
+
+**[Download TOAC Backpacks](https://github.com/Diabeetus247/toac-backpacks/releases/latest/download/TOAC_Backpacks.mcaddon)** (free, 251 KB)
+
+Open the file with Minecraft, then activate *TOAC Backpacks* in your world's settings. More under [Install](#install). [All versions](https://github.com/Diabeetus247/toac-backpacks/releases)
+
 ## The backpacks
 
 | Backpack | Slots | How to get it |
@@ -48,7 +54,7 @@ Slots a backpack does not have yet are filled with a strapped-shut patch.
 
 ## Install
 
-**A single world:** open `releases/TOAC_Backpacks.mcaddon` with Minecraft. Then edit the world, and under
+**A single world:** [download the add-on](https://github.com/Diabeetus247/toac-backpacks/releases/latest/download/TOAC_Backpacks.mcaddon) and open it with Minecraft. Then edit the world, and under
 *Behavior Packs* activate *TOAC Backpacks*. The resource pack is added with it. No experiments are needed.
 
 **A dedicated server:**

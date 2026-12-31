@@ -1,0 +1,83 @@
+name: I made something for the backpacks
+description: "Your own bag, picture, animation, translation or fix: send it to us"
+title: "For the backpacks: "
+body:
+- type: markdown
+  attributes:
+    value: |-
+      **Nice! Show us what you made.**
+
+      You don't need to know GitHub or write code. Fill this in and drop your file. Everybody can read this page, so leave out passwords, server addresses and real names.
+- type: textarea
+  id: what
+  attributes:
+    label: What did you make?
+    description: Tell us what it is and what it does.
+    placeholder: A backpack that looks like a beehive. It has 18 slots, and bees fly around it.
+  validations:
+    required: true
+- type: dropdown
+  id: kind
+  attributes:
+    label: What kind of thing is it?
+    description: Pick everything that fits.
+    multiple: true
+    options:
+    - A new backpack
+    - A look (model or texture)
+    - An animation or a sound
+    - A translation
+    - A fix
+    - Something else
+  validations:
+    required: false
+- type: textarea
+  id: file
+  attributes:
+    label: Drop your file here
+    description: "Put your files in one zip, then drag the zip into this box and wait until its name shows up. GitHub does not take .mcaddon files: change the ending to .zip first. Pictures are welcome too."
+    placeholder: Drop your zip here
+  validations:
+    required: true
+- type: dropdown
+  id: tried
+  attributes:
+    label: Did you try it in the game?
+    description: It is fine if you didn't. Then we know we have to.
+    multiple: false
+    options:
+    - Yes, and it works
+    - Yes, but something is still wrong (I say what below)
+    - Not yet
+  validations:
+    required: false
+- type: dropdown
+  id: who
+  attributes:
+    label: Who made it?
+    description: Send only things you made yourself, or that the maker said you may share.
+    multiple: false
+    options:
+    - I made all of it
+    - Somebody else made some of it (I say who below)
+  validations:
+    required: false
+- type: input
+  id: name
+  attributes:
+    label: What name should we thank?
+    description: If we add it, this name goes on our list of makers. Your gamertag is fine. Don't use your real name if you don't want it seen.
+    placeholder: Your gamertag
+  validations:
+    required: false
+- type: textarea
+  id: more
+  attributes:
+    label: Anything else we should know?
+    description: What is still wrong, who helped you, or where a part comes from.
+    placeholder: My friend BeeKeeper22 painted the texture. The strap still looks a bit off from behind.
+  validations:
+    required: false
+- type: markdown
+  attributes:
+    value: "**What happens next?** We try it out and answer you here. If we add it, everybody gets it for free and you stay its maker. By sending it you agree that we may add it under [the pack's rules](https://github.com/Diabeetus247/toac-backpacks/blob/release/LICENSE.md)."

@@ -1,0 +1,99 @@
+name: Something is broken
+description: A backpack does something strange, or doesn't work at all
+title: "Broken: "
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: |-
+      **Sorry about that. Tell us what happened and we'll look into it.**
+
+      Only the first box is needed. Skip anything you don't know. Everybody can read this page, so leave out passwords, server addresses and real names.
+
+      **Can it copy items or crash a server?** Please don't write it here. Send it to smptoac@gmail.com, so nobody can copy it before it is fixed.
+- type: textarea
+  id: what
+  attributes:
+    label: What went wrong?
+    description: Tell it the way you would tell a friend.
+    placeholder: My iron backpack won't open anymore. I click it and nothing happens.
+  validations:
+    required: true
+- type: textarea
+  id: before
+  attributes:
+    label: What did you do just before that?
+    description: If you can make it happen again, tell us how.
+    placeholder: I put it down on a slab, upgraded it with Iron Fittings, and tried to open it.
+  validations:
+    required: false
+- type: dropdown
+  id: which
+  attributes:
+    label: Which backpack was it?
+    description: Pick everything that fits.
+    multiple: true
+    options:
+    - Leather
+    - Copper
+    - Iron
+    - Golden
+    - Diamond
+    - Netherite
+    - The fittings
+    - Not sure
+  validations:
+    required: false
+- type: dropdown
+  id: where
+  attributes:
+    label: Where were you playing?
+    description: Pick one.
+    multiple: false
+    options:
+    - In my own world
+    - On a Realm
+    - On a server
+    - Not sure
+  validations:
+    required: false
+- type: dropdown
+  id: device
+  attributes:
+    label: What do you play on?
+    description: Pick one.
+    multiple: false
+    options:
+    - Windows PC
+    - Xbox
+    - PlayStation
+    - Nintendo Switch
+    - Phone or tablet
+    - Something else
+  validations:
+    required: false
+- type: input
+  id: minecraft
+  attributes:
+    label: Which Minecraft version do you have?
+    description: It is written small on Minecraft's start screen. Leave it empty if you can't find it.
+    placeholder: "1.26.71"
+  validations:
+    required: false
+- type: input
+  id: pack
+  attributes:
+    label: Which version of TOAC Backpacks do you have?
+    description: It is on the page where you downloaded it. Leave it empty if you don't know.
+    placeholder: "1.0.0"
+  validations:
+    required: false
+- type: textarea
+  id: picture
+  attributes:
+    label: Do you have a picture or a video?
+    description: Drag it into this box. It helps a lot, but you don't have to.
+    placeholder: Drop it here
+  validations:
+    required: false

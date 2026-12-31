@@ -1,0 +1,33 @@
+name: I have a question
+description: You are stuck, or you want to know something
+title: "Question: "
+labels:
+- question
+body:
+- type: markdown
+  attributes:
+    value: |-
+      **Just ask. There are no silly questions.**
+
+      The [questions people ask](https://github.com/Diabeetus247/toac-backpacks/blob/release/QUESTIONS.md) page may already have your answer. Everybody can read this page, so leave out passwords, server addresses and real names.
+- type: textarea
+  id: question
+  attributes:
+    label: What do you want to know?
+    description: If something doesn't work, tell us how far you got.
+    placeholder: I opened the file and Minecraft imported it, but I can't find the backpacks in my world.
+  validations:
+    required: true
+- type: dropdown
+  id: where
+  attributes:
+    label: Where do you want to use the backpacks?
+    description: Pick one. Skip it if you're not sure.
+    multiple: false
+    options:
+    - In my own world
+    - On a Realm
+    - On a server
+    - Not sure
+  validations:
+    required: false

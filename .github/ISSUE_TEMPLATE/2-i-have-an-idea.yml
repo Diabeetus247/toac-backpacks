@@ -1,0 +1,36 @@
+name: I have an idea
+description: Something new the backpacks could do
+title: "Idea: "
+labels:
+- enhancement
+body:
+- type: markdown
+  attributes:
+    value: |-
+      **We'd like to hear it. Big or small, both are fine.**
+
+      Only the first box is needed. Everybody can read this page, so leave out passwords, server addresses and real names.
+- type: textarea
+  id: idea
+  attributes:
+    label: What is your idea?
+    description: A few words are enough.
+    placeholder: I want to dye my backpack in any colour.
+  validations:
+    required: true
+- type: textarea
+  id: why
+  attributes:
+    label: When would you use it?
+    description: This helps us understand what you need it for.
+    placeholder: My friends and I all wear the same bag, and we mix them up.
+  validations:
+    required: false
+- type: textarea
+  id: picture
+  attributes:
+    label: Do you have a drawing or a picture?
+    description: Drag it into this box, if you have one. A quick sketch is fine.
+    placeholder: Drop it here
+  validations:
+    required: false

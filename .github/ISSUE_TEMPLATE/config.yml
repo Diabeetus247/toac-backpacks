@@ -1,5 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Questions people ask
-    url: https://github.com/Diabeetus247/toac-backpacks/blob/release/QUESTIONS.md
-    about: Look here first. Most answers are on this page.
+- name: Questions people ask
+  url: "https://github.com/Diabeetus247/toac-backpacks/blob/release/QUESTIONS.md"
+  about: Look here first. Your answer may already be on this page.
+- name: Not used to GitHub?
+  url: "https://toacsmp.com/discord"
+  about: Come to our Discord and ask us there.
+- name: Found a way to copy items or crash a server?
+  url: "https://github.com/Diabeetus247/toac-backpacks/blob/release/SECURITY.md"
+  about: Please don't post it where everybody can read it. This page says where to send it.
