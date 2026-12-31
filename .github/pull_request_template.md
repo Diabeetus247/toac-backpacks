@@ -1,9 +1,19 @@
-**What did you add?**
+### What did you make?
+Tell us in your own words. For example: *a backpack that looks like a beehive, with 18 slots.*
 
 
-**What did you try it on?** (Minecraft version, test world)
+
+### Did you try it in the game?
+Tell us what worked and what didn't. "Not yet" is fine too.
 
 
-- [ ] It is my own work, or I say above whose it is.
-- [ ] Nothing private is in it: no passwords, server addresses or player data.
-- [ ] It is for TOAC Backpacks, under `LICENSE.md`.
+
+### Who made it?
+Your gamertag is fine. If somebody helped you, or a part comes from somewhere else, write that here.
+
+
+
+---
+**Is this page confusing?** [Use this form instead](https://github.com/Diabeetus247/toac-backpacks/issues/new?template=4-i-made-something.yml). It asks one thing at a time, and you just drop your file in.
+
+Everybody can read this page, so leave out passwords and server addresses. What you send in is shared under [the pack's rules](https://github.com/Diabeetus247/toac-backpacks/blob/release/LICENSE.md).
